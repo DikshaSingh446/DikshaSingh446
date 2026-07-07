@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi 👋, I'm Diksha Singh
 
-<!--
-**DikshaSingh446/DikshaSingh446** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Engineering Student | MERN Stack Developer
 
-Here are some ideas to get you started:
+Passionate about building real-world web applications using the MERN Stack. I enjoy solving DSA problems and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 3rd Year CSE Student
+- 💻 MERN Stack Developer
+- 🌱 Currently Learning Data Structures & Algorithms (DSA)
+- 📍 Satna, Madhya Pradesh, India
+
+## 🛠️ Tech Stack
+- C++
+- Java
+- JavaScript
+- HTML
+- CSS
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- SQL
+- Git & GitHub
+
+## 📂 Projects
+- 🚨 Women Safety Analytics & SOS Alert System
+- 🌦️ Weather Forecast App
+- 💱 Currency Converter
+- ✅ Todo App
+- 🎮 Tic Tac Toe Game
+
+## 🎯 Goals
+- Master Data Structures & Algorithms
+- Build impactful Full-Stack Applications
+- Contribute to Open Source
+
+## 🌐 Connect With Me
+- 💼 LinkedIn: https://www.linkedin.com/in/diksha-singh-4320aa337
+- 🧩 LeetCode: https://leetcode.com/u/diksha_singh6262/
+- 📚 GeeksforGeeks: https://www.geeksforgeeks.org/profile/dikshasin4y1t
+- 📧 Email: dikshasingh88437@gmail.com
+
+⭐ *Keep Learning • Keep Building • Keep Growing* 🚀
